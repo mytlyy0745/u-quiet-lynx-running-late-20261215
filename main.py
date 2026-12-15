@@ -8,9 +8,9 @@ Writes a single short line to /output/entry.txt (falling back to
 import os
 
 LINE = (
-    "Sorry I'm late — a mime trapped me in an invisible box outside "
+    "Sorry I'm late — a mime trapped me in an invisible studio outside "
     "the bakery; every time I found the door, he added a lock, a "
-    "deadbolt, and finally a rent bill."
+    "deadbolt, then evicted me for late rent."
 )
 
 
