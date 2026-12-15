@@ -9,8 +9,8 @@ import os
 
 LINE = (
     "Sorry I'm late — a mime trapped me in an invisible box outside "
-    "the bakery, and every time I found the door, he quietly added "
-    "another invisible lock."
+    "the bakery; every time I found the door, he added a lock, a "
+    "deadbolt, and finally a rent bill."
 )
 
 
